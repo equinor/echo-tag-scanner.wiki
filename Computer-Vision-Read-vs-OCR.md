@@ -2,9 +2,11 @@
 This manual test run is looking at the performance of Computer Vision Read (we call it just **Read**) versus Computer Vision OCR (we call it just **OCR**). The chief difference between these endpoints is that Read will also do object clarification and image description, in addition to OCR. 
 
 Read API definition:
+
 https://centraluseuap.dev.cognitive.microsoft.com/docs/services/computer-vision-v3-2/operations/56f91f2e778daf14a499f20d
 
 OCR API definition:
+
 https://centraluseuap.dev.cognitive.microsoft.com/docs/services/computer-vision-v3-2/operations/56f91f2e778daf14a499f20d
 
 This test uses 11 different captures from various installations and we see how accurately the OCR services respon. We ignore non-tag numbers on the signs.
