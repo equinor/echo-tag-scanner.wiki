@@ -1,6 +1,10 @@
 ## Description
 This manual test run is looking at the performance of Computer Vision Read (we call it just **Read**) versus Computer Vision OCR (we call it just **OCR**). The chief difference between these endpoints is that Read will also do object clarification and image description, in addition to OCR. 
 
+**Update 06-03-2024**
+
+New tests are added for Azure AI Vision in addition to the Computer Vision services. AI Vision appears to be a marketing rebrand to appeal to the AI popularity. The APIs still point to Computer Vision 4.x, but it seems the machine learning models have since further matured and this time around the Read API (we'll call it AI Read) gives a 100% score compared to the 77% measured about 1 year ago.
+
 Read API definition:
 
 https://centraluseuap.dev.cognitive.microsoft.com/docs/services/computer-vision-v3-2/operations/56f91f2e778daf14a499f20d
@@ -34,8 +38,11 @@ Here is the tally:
 
 - This gives us a hit rate of 77% before OCR postprocessing.
 - After OCR postprocessing, the best case hit rate is 100%.
- 
-So in conclusion, the Read service should be used over the OCR service as it delivers a lot more consistent results. The OCR service is very dependent on post-processing. In addition, Read performs a lot better on worn tag signs.
+
+**AI Read**
+
+✔️ 19   🟨 0  ❌ 0
+
 
 ## The test material
 # 
@@ -47,6 +54,8 @@ So in conclusion, the Read service should be used over the OCR service as it del
 
 **Read:** 52-LD-5173 ✔️
 
+**AI Read:** 52-LD-5173 ✔️
+
 ***
 
 ![2](https://user-images.githubusercontent.com/10920843/215071655-7a0094e3-fa9e-4528-8f09-d7737fab442f.png)
@@ -57,6 +66,8 @@ So in conclusion, the Read service should be used over the OCR service as it del
 
 **Read:** 29C1262A ✔️
 
+**AI Read:** 29C1262A ✔️ 
+
 ***
 ![3](https://user-images.githubusercontent.com/10920843/215072125-9b6e06b8-3316-474f-aa0a-a7ece759f6f1.png)
 
@@ -66,6 +77,8 @@ So in conclusion, the Read service should be used over the OCR service as it del
 
 **Read:** R-93AD214. 🟨
 
+**AI Read**: R-93AD214 ✔️
+
 ![4](https://user-images.githubusercontent.com/10920843/215072298-d06a323a-2cd9-46d6-997f-37afccbd6082.png)
 
 **Expected result:** W-00XU203
@@ -74,8 +87,9 @@ So in conclusion, the Read service should be used over the OCR service as it del
 
 **Read:** W-00XU203 ✔️
 
-***
+**Read AI:** W-00XU203 ✔️
 
+***
 
 ![5](https://user-images.githubusercontent.com/10920843/215072515-d400e004-38c5-42bb-a517-b0898d46d3f3.png)
 
@@ -84,6 +98,8 @@ So in conclusion, the Read service should be used over the OCR service as it del
 **OCR:** No detection ❌
 
 **Read:** JB-PBI-X ✔️
+
+**AI Read:** JB-PBI-X ✔️
 
 ***
 
@@ -114,6 +130,14 @@ R-70JF002C ✔️
 
 (R-85EL4028-507) 🟨
 
+**AI Read:** 
+
+R-70JF002C ✔️
+
+(R-85EL402A-507) ✔️
+
+(R-85EL402B-507) ✔️
+
 ***
 
 ![7](https://user-images.githubusercontent.com/10920843/215073230-6758300f-bde0-4e76-848e-ffb304309ee0.png)
@@ -142,6 +166,14 @@ R-87JC004 ✔️
 (R-85EL402A-530) ✔️
 
 (R-85EL402B-530) ✔️
+
+**AI Read:**
+
+R-87JC004 ✔️
+
+(R-85EL402A-530) ✔️
+
+(R-85EL402B-530) ✔️
 ***
 
 ![8](https://user-images.githubusercontent.com/10920843/215073537-d231c6ec-6494-4ec9-89eb-c54312c7c0f4.png)
@@ -162,6 +194,11 @@ R-87JC004 ✔️
 
 2\"-VF-54-4980-AC10A-0 ✔️
 
+**AI Read:**
+
+57-JA-401 ✔️
+
+2"-VF-54-4980-AC10A-0 ✔️
 ***
 
 ![9](https://user-images.githubusercontent.com/10920843/215073956-cdd10724-2231-4d8b-a1eb-d5add8d65445.png)
@@ -184,6 +221,11 @@ ST-JA-401 🟨
 
 2\"-Al-60-4304 🟨
 
+**AI Read:**
+
+57-JA-401 ✔️
+
+2"-AI-60-4304 ✔️
 ***
 
 ![10](https://user-images.githubusercontent.com/10920843/215074224-4ab05e12-077a-4d3c-b738-b3d64b9b1b20.png)
@@ -199,6 +241,10 @@ ST-JA-401 🟨
 -2371 ❌
 
 (The word reassembler will ensure this tag number is recognized ✔️)
+
+**AI Read:**
+
+54-LD-2371 ✔️
 
 ***
 
@@ -217,4 +263,10 @@ H-08-0130" 🟨
 R-811 ✔️
 
 H-08-0130 ✔️
+
+**AI Read:**
+
+R-811 ✔️
+
+H-08-0130✔️
 
