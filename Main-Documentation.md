@@ -51,7 +51,6 @@ When we have obtained permission from the users, we can then construct a MediaSt
 With the mediastream object, we can assign it as a source to a standard HTML video element. We are then streaming from the device camera to a video element, emulating a viewfinder.
 
 Finally, we also define a "capture area", which the users can identify as a marked area in their viewfinder. When a capture happens, only whatever is inside the capture area is captured.
-![image](https://user-images.githubusercontent.com/10920843/182128953-55f21653-bc05-47eb-915a-8254e0f7d5de.png)
 
 ### Camera capture
 In this stage, we are capturing a frame from the video stream before putting it in memory. In order for this to work, the scanner features a hidden canvas element which is used for temporary storage between postprocessing operations.
