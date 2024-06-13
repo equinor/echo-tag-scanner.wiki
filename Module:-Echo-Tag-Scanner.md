@@ -1,5 +1,6 @@
 ## Echo Tag Scanner overview
-Echo Tag Scanner is a camera application designed to perform OCR on physical tag signs in Equinor installations.
+The tag scanner uses the camera to read and interpret the tags in the field to make searching for the tag faster and easier. Given that the users in field are wearing protective gear and have devices encased in protective cases, typing tag numbers manually are cumbersome and prone to errors.
+By using tag scanning, the camera reads and searches directly for the tag, and not additional input is needed in most cases.
 
 ### Where it is used today
 The Tag Scanner is integrated in Echo today and is available to all installations.
