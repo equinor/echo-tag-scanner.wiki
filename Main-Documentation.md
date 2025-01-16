@@ -35,7 +35,7 @@ The scanner is available for all Echo users on all installations. A sizeable gro
 This is the stage where we load up the UI, gain access to the device scanner and construct the scanner classes. 
 
 The users will during their first visit be prompted to give access to their scanner device, which in turn gives us the opportunity to construct the classes. If the users clear their browser cache, visit with another browser or perhaps use a new device, they will be prompted again for permission.
-If the user denies the request, we simply navigate them back to Echo. __(Subject to change)__
+If the user denies the request, we simply navigate them back to Echo.
 
 Once we have permission, we have to determine a fitting resolution for the scanner. Prior to the request, there is no way of knowing the capabilities of the scanner we want to use and instead, we have to rely on setting constraints to our scanner requests. We then put in a request for the scanner running at a certain resolution, at a certain framerate and with no audio channels.
 
